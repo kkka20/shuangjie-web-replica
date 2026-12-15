@@ -40,16 +40,32 @@
 
 界面上的仪表会实时显示车速、温度、风速和勘测进度。
 
-## 运行
+## 开始游玩
 
-最简单的办法：双击 `index.html`。
+### 方式一：在线玩（推荐，手机也能开）
 
-也可以用本地静态服务打开：
+开启 GitHub Pages 后直接访问：
+
+```
+https://kkka20.github.io/shuangjie-web-replica/
+```
+
+> 仓库维护者首次开启：`Settings` → `Pages` → `Source` 选 `Deploy from a branch` → `Branch` 选 `main`、目录选 `/ (root)` → `Save`。约 1 分钟后上面的地址即可访问。
+
+### 方式二：下载到本地玩
+
+1. 打开仓库页，点绿色 `Code` → `Download ZIP`
+2. 解压后双击 `index.html` 即可
+
+或者用命令行：
 
 ```bash
-python3 -m http.server 8000
-# 浏览器访问 http://localhost:8000
+git clone git@github.com:kkka20/shuangjie-web-replica.git
+cd shuangjie-web-replica
+python3 -m http.server 8000   # 浏览器访问 http://localhost:8000
 ```
+
+> 注意：在 GitHub 页面里直接点 `index.html` 只会显示源码，GitHub 不渲染 HTML，所以想玩请用上面两种方式。
 
 ## 目录
 
